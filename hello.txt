@@ -1,5 +1,4 @@
 hello, bro
 
 wassup man
-
-get out -_-
+after clone, commit test
